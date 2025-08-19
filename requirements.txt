@@ -5,3 +5,7 @@ ipykernel
 langchain-groq
 langchain-openai
 streamlit
+wikipedia
+langchain_community
+langchain-tavily
+arxiv
